@@ -1,9 +1,9 @@
 #  Команда "Happy Control":1st_place_medal: 
 ## Состав нашей команды : 
-### * Тамара Минаева https://vk.com/no_wy            GitHub: https://github.com/tom1604
-### * Анна Мишкова  https://vk.com/annamishkova      GitHub: https://github.com/AnnaMishkova
-### * Алексей Герасимов  https://vk.com/alfack       GitHub: https://vk.com/alfack
-### * Григорий Ярошенко  https://vk.com/grishka_er   GitHub: https://github.com/Grisha321
+###  Тамара Минаева https://vk.com/no_wy            
+### Анна Мишкова  https://vk.com/annamishkova      
+###  Алексей Герасимов  https://vk.com/alfack       
+###  Григорий Ярошенко  https://vk.com/grishka_er   
 
 
 ``Наша команда изнчально состояла из четырех человек и дошла до конца с твердо поднятой головой, хотя и не без трудностей.
