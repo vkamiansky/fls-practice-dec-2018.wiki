@@ -11,7 +11,7 @@ vk: https://vk.com/no_wy
 email: minaeva-toma-ya@yandex.ru
 ### Анна Мишкова  
 vk: https://vk.com/annamishkova  
-email:    
+email: anyamishkova@gmail.com    
  
 
 ``Наша команда изначально состояла из четырех человек и дошла до конца с твердо поднятой головой, хотя и не без трудностей.
