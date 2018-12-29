@@ -1,17 +1,28 @@
 #  Команда "Control Stars"
 ## Состав нашей команды : 
-###  Алексей Герасимов 
-vk: https://vk.com/alfack 
-email:
-### Григорий Ерошенко 
+* ###  Алексей Герасимов 
+ ![](http://img.pichold.ru/s/396cc6d8ebd266a48709d30e44031be8/)
+
+ vk: https://vk.com/alfack 
+ email: alexger97@gmail.com
+
+
+* ### Григорий Ерошенко 
+![](http://img.pichold.ru/s/2c2df9e707ea0cc66f87c8333a91c3e1/)
+
 vk: https://vk.com/grishka_e
-email: Grisha_123@inbox.ru
-### Тамара Минаева
-vk: https://vk.com/no_wy 
-email: minaeva-toma-ya@yandex.ru
-### Анна Мишкова  
-vk: https://vk.com/annamishkova  
-email: anyamishkova@gmail.com    
+ email: Grisha_123@inbox.ru
+* ### Тамара Минаева
+*![](http://img.pichold.ru/s/16c2275f8fb247f29b3e2c137f41d3e7/)
+
+ vk: https://vk.com/no_wy 
+ email: minaeva-toma-ya@yandex.ru
+* ### Анна Мишкова  
+ ![](http://img.pichold.ru/s/23582c4f4fd1b9dbe8303ecec1822e96/)
+
+ vk: https://vk.com/annamishkova  
+ email: anyamishkova@gmail.com    
+ 
  
 
 ``Наша команда изначально состояла из четырех человек и дошла до конца с твердо поднятой головой, хотя и не без трудностей.
