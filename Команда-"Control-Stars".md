@@ -1,5 +1,4 @@
-#  Команда "Control Stars":1st_place_medal: 
-![Команда](https://isu.ifmo.ru/pls/apex/f?p=2156:0:102243834856663:AVATAR:NO::T_UID:184925)
+#  Команда "Control Stars":1st_place_medal
 ## Состав нашей команды : 
 ###  Алексей Герасимов 
 vk: https://vk.com/alfack 
