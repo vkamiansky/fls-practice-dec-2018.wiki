@@ -13,7 +13,7 @@
 vk: https://vk.com/grishka_e
  email: Grisha_123@inbox.ru
 * ### Тамара Минаева
-*![](http://img.pichold.ru/s/16c2275f8fb247f29b3e2c137f41d3e7/)
+![](http://img.pichold.ru/s/16c2275f8fb247f29b3e2c137f41d3e7/)
 
  vk: https://vk.com/no_wy 
  email: minaeva-toma-ya@yandex.ru
