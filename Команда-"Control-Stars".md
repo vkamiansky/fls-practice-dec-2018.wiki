@@ -1,4 +1,4 @@
-#  Команда "Control Stars":1st_place_medal
+#  Команда "Control Stars"
 ## Состав нашей команды : 
 ###  Алексей Герасимов 
 vk: https://vk.com/alfack 
