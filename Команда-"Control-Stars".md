@@ -6,7 +6,7 @@ email:
 ###  Григорий Ерошенко 
 vk: https://vk.com/grishka_e
 email:
-###  Тамара Минаева 
+###  Тамара Минаева ![](https://isu.ifmo.ru/pls/apex/f?p=2156:2:102243834856663::NO:RP:)
 vk: https://vk.com/no_wy 
 email: minaeva-toma-ya@yandex.ru
 ### Анна Мишкова  
