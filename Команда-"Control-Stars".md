@@ -10,7 +10,7 @@
 * ### Григорий Ерошенко 
 ![](http://img.pichold.ru/s/2c2df9e707ea0cc66f87c8333a91c3e1/)
 
-vk: https://vk.com/grishka_e
+vk: https://vk.com/grishka_er
  email: Grisha_123@inbox.ru
 * ### Тамара Минаева
 ![](http://img.pichold.ru/s/16c2275f8fb247f29b3e2c137f41d3e7/)
