@@ -3,11 +3,11 @@
 ###  Алексей Герасимов 
 vk: https://vk.com/alfack 
 email:
-### ![Григорий](https://pp.userapi.com/c851016/v851016407/76fa1/cZI6onkVDrs.jpg)
+### 
 ### Григорий Ерошенко 
 vk: https://vk.com/grishka_e
 email: Grisha_123@inbox.ru
-### ![Тамара](https://psv4.userapi.com/c848016/u10466871/docs/d16/d6fbc3fda076/u245891.jpg?extra=pm4eq5AvRMj9Z-Y_5SA4xK7ExxRdKJYDY7NZ0SiWjoS5qGRl_014uo5-jG-MC2WOsMcYOo51_0861imnIrRAXFUM75P4qmivyoiKyoBQEwvkbG_6kHpjuu4G9f35AlPrYLmxjq4SsB406O-7_UrP7jc)
+### 
 ### Тамара Минаева
 vk: https://vk.com/no_wy 
 email: minaeva-toma-ya@yandex.ru
